@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>My Tasks</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>My Tasks</h1>
+
+<div class="task-input">
+
+<input id="taskInput" placeholder="What needs to be done?">
+
+<button onclick="addTask()">Add</button>
+
+</div>
+
+<p id="emptyMessage">No tasks yet. Add one above.</p>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
